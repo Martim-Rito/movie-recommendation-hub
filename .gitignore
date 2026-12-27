@@ -1,0 +1,68 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+build/
+dist/
+coverage/
+
+# Caches and temporary files
+.cache/
+__pycache__/
+*.py[cod]
+tmp/
+temp/
+*.tmp
+*.log
+*.tgz
+
+# Editor settings
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Application development artifacts
+.angular/
+.pytest_cache/
+.venv/
+venv/
+.coverage
+.coverage.*
+coverage.json
+htmlcov/
+app/backend/*/instance/
+
+# Credentials, keys and infrastructure state (never commit)
+*.pem
+*.key
+*.p12
+*.pfx
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+kubeconfig*
+*.kubeconfig
+inventory.gcp.ini
+db-passwords.env
+.run/
+
+# Third-party catalog artwork downloaded at ingestion time
+app/backend/movie-service/assets/posters/
+
+# Local tooling
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.angular/
